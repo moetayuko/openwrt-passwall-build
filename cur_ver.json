@@ -2,16 +2,16 @@
   "version": 2,
   "data": {
     "packages": {
-      "version": "bebbcc24c9d6b2736763d0b35f478ca294d4d52c",
-      "revision": "bebbcc24c9d6b2736763d0b35f478ca294d4d52c"
+      "version": "c64fa3fe4454989e709855d18fd2a4392351fdf5",
+      "revision": "c64fa3fe4454989e709855d18fd2a4392351fdf5"
     },
     "passwall": {
-      "version": "a84a571facfba3fa0f7eed96639e5069d40f2be7",
-      "revision": "a84a571facfba3fa0f7eed96639e5069d40f2be7"
+      "version": "ed2cd8f461e1b120384430ebd9b7d6f10979b5fc",
+      "revision": "ed2cd8f461e1b120384430ebd9b7d6f10979b5fc"
     },
     "passwall2": {
-      "version": "5f3a8d7536e8acaababf856ed237cffbae52af1f",
-      "revision": "5f3a8d7536e8acaababf856ed237cffbae52af1f"
+      "version": "8b682d0f19c548f48641e4f4016f7ac39c6e35e3",
+      "revision": "8b682d0f19c548f48641e4f4016f7ac39c6e35e3"
     }
   }
 }
